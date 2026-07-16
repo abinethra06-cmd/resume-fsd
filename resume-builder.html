@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Resume Builder</title>
+</head>
+
+<body>
+
+<h1>Resume Data Form</h1>
+
+<p>Fill in your details below. The form uses HTML5 validation and sends the details through your email application.</p>
+
+<form action="mailto:abinethra06@gmail.com" method="get" enctype="text/plain">
+
+<fieldset>
+
+<legend>Candidate Details</legend>
+
+<label for="name">Full Name:</label><br>
+<input type="text" id="name" name="Full Name" required minlength="3">
+<br><br>
+
+<label for="email">Email Address:</label><br>
+<input type="email" id="email" name="Email" required>
+<br><br>
+
+<label for="phone">Phone Number:</label><br>
+<input type="tel" id="phone" name="Phone Number" pattern="[0-9]{10}" placeholder="Enter 10-digit phone number" required>
+<br><br>
+
+<label for="skill">Skill:</label><br>
+<input list="skills" id="skill" name="Skill" required>
+
+<datalist id="skills">
+<option value="HTML">
+<option value="Python">
+<option value="Java">
+<option value="C Programming">
+<option value="SQL">
+<option value="Linux">
+<option value="Problem Solving">
+<option value="Web Development">
+<option value="GitHub">
+<option value="Communication Skills">
+</datalist>
+
+<br><br>
+
+<label for="experience">Experience Description:</label><br>
+<textarea id="experience" name="Experience Description" rows="6" cols="40" minlength="20" required placeholder="Describe your internship, project or experience"></textarea>
+
+<br><br>
+
+<input type="submit" value="Send My Details">
+
+<input type="reset" value="Reset">
+
+</fieldset>
+
+</form>
+
+<h3>Instructions</h3>
+
+<ul>
+<li>All fields are mandatory.</li>
+<li>Enter a valid email address.</li>
+<li>Phone number must contain exactly 10 digits.</li>
+<li>Select a skill from the suggested list.</li>
+<li>Experience description must contain at least 20 characters.</li>
+<li>Click <b>Send My Details</b> to open your email application.</li>
+</ul>
+
+</body>
+</html>
